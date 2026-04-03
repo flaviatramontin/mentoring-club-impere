@@ -1,0 +1,98 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a1505"/>
+      <stop offset="60%" stop-color="#0e1a06"/>
+      <stop offset="100%" stop-color="#060e03"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="900" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0c882" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ca9c60" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="figureGrad" x1="450" y1="200" x2="450" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1c2e0b"/>
+      <stop offset="70%" stop-color="#111e08"/>
+      <stop offset="100%" stop-color="#0a1205"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#ca9c60" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#ca9c60" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%" r="40%">
+      <stop offset="0%" stop-color="#8b0304" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#8b0304" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skinGlow" cx="50%" cy="40%" r="35%">
+      <stop offset="0%" stop-color="#ca9c60" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ca9c60" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="50%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="#030805" stop-opacity="0.7"/>
+    </radialGradient>
+    <linearGradient id="bottomFade" x1="0" y1="900" x2="0" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="#060e03" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="topFade" x1="0" y1="0" x2="0" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060e03" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base -->
+  <rect width="900" height="1100" fill="url(#bgGrad)"/>
+  <rect width="900" height="1100" fill="url(#glow1)"/>
+  <rect width="900" height="1100" fill="url(#glow2)"/>
+  <rect width="900" height="1100" fill="url(#skinGlow)"/>
+
+  <!-- Subtle dot pattern -->
+  <g opacity="0.035" fill="#ca9c60">
+    <circle cx="90" cy="90" r="2"/><circle cx="270" cy="90" r="2"/><circle cx="450" cy="90" r="2"/><circle cx="630" cy="90" r="2"/><circle cx="810" cy="90" r="2"/>
+    <circle cx="90" cy="270" r="2"/><circle cx="270" cy="270" r="2"/><circle cx="450" cy="270" r="2"/><circle cx="630" cy="270" r="2"/><circle cx="810" cy="270" r="2"/>
+    <circle cx="90" cy="450" r="2"/><circle cx="270" cy="450" r="2"/><circle cx="450" cy="450" r="2"/><circle cx="630" cy="450" r="2"/><circle cx="810" cy="450" r="2"/>
+    <circle cx="90" cy="630" r="2"/><circle cx="270" cy="630" r="2"/><circle cx="450" cy="630" r="2"/><circle cx="630" cy="630" r="2"/><circle cx="810" cy="630" r="2"/>
+    <circle cx="90" cy="810" r="2"/><circle cx="270" cy="810" r="2"/><circle cx="450" cy="810" r="2"/><circle cx="630" cy="810" r="2"/><circle cx="810" cy="810" r="2"/>
+  </g>
+
+  <!-- Elegant circle accent -->
+  <circle cx="450" cy="380" r="300" fill="none" stroke="#ca9c60" stroke-width="1" stroke-opacity="0.1"/>
+  <circle cx="450" cy="380" r="240" fill="none" stroke="#ca9c60" stroke-width="0.5" stroke-opacity="0.07"/>
+
+  <!-- Shoulder/body shape -->
+  <path d="M130 1100 C130 800 200 700 280 650 L280 1100Z" fill="url(#figureGrad)" opacity="0.7"/>
+  <path d="M770 1100 C770 800 700 700 620 650 L620 1100Z" fill="url(#figureGrad)" opacity="0.7"/>
+  <ellipse cx="450" cy="900" rx="280" ry="200" fill="url(#figureGrad)" opacity="0.85"/>
+  <rect x="170" y="700" width="560" height="400" fill="url(#figureGrad)" opacity="0.9"/>
+
+  <!-- Neck -->
+  <rect x="410" y="560" width="80" height="130" rx="30" fill="#1a280a" opacity="0.9"/>
+
+  <!-- Head/face -->
+  <ellipse cx="450" cy="430" rx="150" ry="175" fill="#1c2e0b" opacity="0.95"/>
+  <ellipse cx="450" cy="420" rx="130" ry="155" fill="#213412" opacity="0.6"/>
+
+  <!-- Hair -->
+  <path d="M300 370 Q280 220 350 140 Q400 80 450 70 Q500 80 550 140 Q620 220 600 370" fill="#0a1205" opacity="0.98"/>
+  <path d="M300 370 Q285 430 295 530" stroke="#0a1205" stroke-width="30" stroke-linecap="round" opacity="0.9"/>
+  <path d="M600 370 Q615 430 605 530" stroke="#0a1205" stroke-width="30" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Gold diagonal accent lines -->
+  <line x1="60" y1="200" x2="200" y2="80" stroke="#ca9c60" stroke-width="1" stroke-opacity="0.2"/>
+  <line x1="700" y1="120" x2="860" y2="280" stroke="#ca9c60" stroke-width="1" stroke-opacity="0.15"/>
+  <line x1="60" y1="900" x2="180" y2="1040" stroke="#ca9c60" stroke-width="1" stroke-opacity="0.1"/>
+
+  <!-- Badge / credential card -->
+  <rect x="580" y="620" width="260" height="130" rx="22" fill="rgba(10,21,4,0.9)" stroke="#ca9c60" stroke-width="1" stroke-opacity="0.35"/>
+  <rect x="604" y="648" width="50" height="6" rx="3" fill="#ca9c60" fill-opacity="0.55"/>
+  <rect x="604" y="664" width="190" height="5" rx="2.5" fill="#efece7" fill-opacity="0.25"/>
+  <rect x="604" y="678" width="150" height="5" rx="2.5" fill="#efece7" fill-opacity="0.18"/>
+  <rect x="604" y="700" width="40" height="22" rx="11" fill="#ca9c60" fill-opacity="0.15" stroke="#ca9c60" stroke-width="1" stroke-opacity="0.4"/>
+  <text x="612" y="716" font-family="sans-serif" font-size="10" fill="#ca9c60" fill-opacity="0.8">MCI</text>
+  <text x="604" y="736" font-family="sans-serif" font-size="10" fill="#efece7" fill-opacity="0.35" letter-spacing="1.5">MENTORA</text>
+
+  <!-- Vignette -->
+  <rect width="900" height="1100" fill="url(#vignette)"/>
+  <rect width="900" height="200" fill="url(#topFade)"/>
+  <rect y="900" width="900" height="200" fill="url(#bottomFade)"/>
+</svg>
